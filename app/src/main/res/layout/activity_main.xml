@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#FAFAFA">
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Image Slider"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Image Card -->
+    <LinearLayout
+        android:layout_width="320dp"
+        android:layout_height="220dp"
+        android:background="@drawable/image_container_bg"
+        android:elevation="6dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:clipToOutline="true"
+        android:layout_marginBottom="20dp">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:contentDescription="Image Slider" />
+    </LinearLayout>
+
+    <!-- Navigation Buttons -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/prevButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:text="Previous"
+            android:textAllCaps="false"
+            android:backgroundTint="#FF7043"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="sans-serif-medium" />
+
+        <Button
+            android:id="@+id/nextButton"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:text="Next"
+            android:textAllCaps="false"
+            android:backgroundTint="#42A5F5"
+            android:textColor="#FFFFFF"
+            android:fontFamily="sans-serif-medium" />
+    </LinearLayout>
+
+    <!-- Counter Text -->
+    <TextView
+        android:id="@+id/imageCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1 / 4"
+        android:textSize="16sp"
+        android:textColor="#777777"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
